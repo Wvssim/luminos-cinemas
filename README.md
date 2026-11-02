@@ -24,6 +24,22 @@ Les documents suivants détaillent le besoin, la conception et les choix d’imp
 
 > Les sources LaTeX sont disponibles dans [`rapport.tex`](./rapport.tex) et [`cahier_des_charges.tex`](./cahier_des_charges.tex). La compilation requiert XeLaTeX.
 
+Le cahier des charges sert de spécification : 5 modules fonctionnels (vitrine, authentification, tunnel de réservation, espace utilisateur, back-office), exigences de sécurité, performance et maintenabilité, cas d’usage CU-01 à CU-05, modèle de données, stratégie de test et critères d’acceptation fonctionnels et non fonctionnels.
+
+### Conception UML
+
+| Architecture | Cas d’utilisation |
+|---|---|
+| ![Architecture](./public/uml_architecture.png) | ![Cas d’utilisation](./public/uml_usecase.png) |
+
+| Diagramme de classes | Activité : tunnel de réservation |
+|---|---|
+| ![Classes](./public/uml_classes.png) | ![Activité](./public/uml_activite.png) |
+
+| Séquence : réservation | Séquence : paiement |
+|---|---|
+| ![Séquence réservation](./public/uml_sequence_reservation.png) | ![Séquence paiement](./public/uml_sequence_paiement.png) |
+
 ## Stack technique
 
 | Couche | Technologie |
