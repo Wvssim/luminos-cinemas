@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { FILMS } from '../data/films';
 import { screeningsForFilm } from '../data/screenings';
-import { backdropStyle, posterStyle } from '../data/poster';
+import { backdropStyle } from '../data/poster';
+import Poster from './Poster';
 import { dateKey, formatDateLabel, formatTime } from '../data/seatmap';
 
 export default function FilmDetail({
@@ -36,8 +37,8 @@ export default function FilmDetail({
       <section className="scr__hero">
         <div className="scr__heroBg" style={backdropStyle(film)} />
         <div className="scr__heroInner">
-          <div className="scr__poster" style={posterStyle(film)}>
-            {film.poster_text}
+          <div className="scr__poster">
+            <Poster film={film} />
           </div>
           <div>
             <button className="btn btn--ghost" style={{ marginBottom: 20 }} onClick={onBack}>

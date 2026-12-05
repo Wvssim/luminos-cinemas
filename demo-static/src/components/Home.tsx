@@ -1,5 +1,6 @@
 import { FILMS } from '../data/films';
-import { backdropStyle, posterStyle } from '../data/poster';
+import { backdropStyle } from '../data/poster';
+import Poster from './Poster';
 import type { Film } from '../data/types';
 
 export default function Home({ onSelectFilm }: { onSelectFilm: (filmId: string) => void }) {
@@ -57,8 +58,8 @@ export default function Home({ onSelectFilm }: { onSelectFilm: (filmId: string) 
 function FilmCard({ film, onClick }: { film: Film; onClick: () => void }) {
   return (
     <button className="filmCard" onClick={onClick}>
-      <div className="filmCard__poster" style={posterStyle(film)}>
-        {film.poster_text}
+      <div className="filmCard__poster">
+        <Poster film={film} />
       </div>
       <h3 className="filmCard__title">{film.title}</h3>
       <div className="filmCard__meta">
